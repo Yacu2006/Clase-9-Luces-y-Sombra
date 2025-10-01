@@ -7,14 +7,51 @@
     <title>Document</title>
     <!-- Import the component -->
     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <style>
+        model-viewer {
+            width: 500px; /* ajusta tamaño */
+            height: 500px;
+            position: absolute;
+        }
+        #r2d2 {
+            top: 10px;
+            left: 10px;
+        }
+        #muneca {
+            top: 10px;
+            right: 10px;
+        }
+        #cancha {
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+    </style>
 </head>
 
 <body>
     <!-- Use it like any other HTML element -->
-    <model-viewer
-    style="width: 100%; height: 100%; position: fixed;"
+    <model-viewer id="r2d2"
         alt="R2-D2"
         src="./assets/glb/R2-D2.glb" 
+        ar
+        shadow-intensity="1" 
+        camera-controls
+        touch-action="pan-y">
+    </model-viewer>
+
+    <model-viewer id="muneca"
+        alt="R2-D2"
+        src="./assets/glb/muñeca.glb" 
+        ar
+        shadow-intensity="1" 
+        camera-controls
+        touch-action="pan-y">
+    </model-viewer>
+
+    <model-viewer id="cancha"
+        alt="R2-D2"
+        src="./assets/glb/Canchafutbol.glb" 
         ar
         shadow-intensity="1" 
         camera-controls
